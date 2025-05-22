@@ -182,7 +182,7 @@ Wagle
 
 <br/>
 
-<h3>💡 프로젝트 실행 방법 💡</h3>
+<h3>🗂️ 프로젝트 실행 방법 🗂️</h3>
 
 <details>
 <summary>CLI</summary>
