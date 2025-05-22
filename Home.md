@@ -260,8 +260,6 @@ npm run preview
 * 삭제 버튼 클릭 시 해당 기사 localStorage에서 제거 및 DOM에서 삭제 처리
 
 ---
-![스크린샷 2025-05-22 오후 5 06 03](https://github.com/user-attachments/assets/30ebce52-0a77-48a2-9887-da77e59f394d)
-
 
 # **퀴즈 화면(Quiz page)**
 
@@ -280,6 +278,8 @@ npm run preview
 # **게임 모음 화면(Game main page)**
 
 ![게임 모음 화면](https://github.com/user-attachments/assets/3c383658-ce4c-46c0-9e0e-e25daeb3344f)
+
+![image](https://github.com/user-attachments/assets/552624b5-efe5-47b9-a8b7-f2cc13ad373a)
 
 ## 
 
