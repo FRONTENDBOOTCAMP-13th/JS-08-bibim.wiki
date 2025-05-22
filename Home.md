@@ -242,3 +242,13 @@ npm run preview
 
 
 <div align="center"><h2 id="4-Reference"> 4. Reference </h2></div>
+
+- 뉴스보이 App
+  - [Apple store](https://apps.apple.com/kr/app/%EB%89%B4%EC%8A%A4%EB%B3%B4%EC%9D%B4-%EB%A7%A4%EC%9D%BC-%EB%B6%84%EC%95%BC%EB%B3%84-top-10-%EB%89%B4%EC%8A%A4-%EB%B3%B4%EA%B8%B0/id6667097167)
+  - [Google play](https://play.google.com/store/apps/details?id=com.curvedroad.newsboy&hl=ko&pli=1)
+- ChatGPT
+  - [https://chatgpt.com/](https://chatgpt.com/)
+- Claud
+  - [https://claude.ai/](https://claude.ai/)
+- OpenRouter AI
+  - [OpenRouter AI](https://openrouter.ai/)
