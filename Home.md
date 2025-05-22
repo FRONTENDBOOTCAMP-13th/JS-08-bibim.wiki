@@ -66,13 +66,13 @@ Swiper, TailwindCss, OpenRouter AI
 
 | 팀장(PM) | 팀원 | 팀원 | 팀원(PL) |
 |-------|-------|-------|-------|
-| 사진 |  | <img src="https://github.com/user-attachments/assets/2e847766-62ea-41bd-8e77-b3d9063e2354" alt="설명" width="200" height="200"/> | ![SnowDuck](https://github.com/user-attachments/assets/f040c1ff-c9ee-42a0-a26a-4fc0ffb33a68) |
+| <img src="https://github.com/user-attachments/assets/f040c1ff-c9ee-42a0-a26a-4fc0ffb33a68" alt="설명" width="200" height="200"/> | <img src="https://github.com/user-attachments/assets/2e847766-62ea-41bd-8e77-b3d9063e2354" alt="설명" width="200" height="200"/> | <img src="https://github.com/user-attachments/assets/f040c1ff-c9ee-42a0-a26a-4fc0ffb33a68" alt="설명" width="200" height="200"/> | <img src="https://github.com/user-attachments/assets/f040c1ff-c9ee-42a0-a26a-4fc0ffb33a68" alt="설명" width="200" height="200"/> |
 | 김경민 | 김연호 | 김현지 | 이선진 |
 | ENTP | ENFP | ENTJ | INFJ |
 | [github](https://github.com/JJUKKULI) | [github](https://github.com/KYDDD) | [github](https://github.com/hyunji1117) | [github](https://github.com/SJ-1011) |
 
 
-
+https://github.com/user-attachments/assets/f040c1ff-c9ee-42a0-a26a-4fc0ffb33a68
 ![image](https://github.com/user-attachments/assets/2e847766-62ea-41bd-8e77-b3d9063e2354)
 </div>
 
