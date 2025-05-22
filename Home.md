@@ -72,8 +72,7 @@ Swiper, TailwindCss, OpenRouter AI
 | [github](https://github.com/JJUKKULI) | [github](https://github.com/KYDDD) | [github](https://github.com/hyunji1117) | [github](https://github.com/SJ-1011) |
 
 
-https://github.com/user-attachments/assets/f040c1ff-c9ee-42a0-a26a-4fc0ffb33a68
-![image](https://github.com/user-attachments/assets/2e847766-62ea-41bd-8e77-b3d9063e2354)
+
 </div>
 
 ## 3. 프로젝트 세부내용
