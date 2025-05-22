@@ -242,18 +242,22 @@ npm run preview
 
 
 
-여기에 첫 화면(랜딩 페이지) 기능들 설명하기
-
-
-
 **메인 화면(Main page)**
 
 ![메인 화면 이미지](https://github.com/user-attachments/assets/2487edd4-fa3b-4371-97a5-3803587e3bde)
 
 
-여기에 메인 화면(메인 페이지) 기능들 설명하기
+**퀴즈 화면(Quiz page)**
 
-그 외에 페이지들이랑 기능들 이미지 올리고 설명...
+![퀴즈 화면 이미지](https://github.com/user-attachments/assets/2ed1afc9-4fd5-4b43-8b05-bc56e23a7106)
+
+
+**게임 모음 화면(Game main page)**
+
+![게임 모음 화면](https://github.com/user-attachments/assets/3c383658-ce4c-46c0-9e0e-e25daeb3344f)
+
+
+
 
 
 
