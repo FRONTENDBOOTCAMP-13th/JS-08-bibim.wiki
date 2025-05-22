@@ -1,1 +1,3 @@
-# Welcome to the JS-08-bibim wiki!
+# Wagle: 뉴스가 모이는 곳
+
+
