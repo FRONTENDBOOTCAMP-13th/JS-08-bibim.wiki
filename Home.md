@@ -73,7 +73,7 @@ OpenRouter는 다양한 AI 모델을 하나의 통합 API를 통해 제공하는
 
 <br/>
 
-<div align="center"><h2> 2. 팀 소개 </h2></div>
+<div align="center"><h2 id="2-팀-소개"> 2. 팀 소개 </h2></div>
 
 
 <h3>🍜 팀 이름 🍜</h3>
@@ -97,7 +97,7 @@ OpenRouter는 다양한 AI 모델을 하나의 통합 API를 통해 제공하는
 <br/>
 
 
-<div align="center"><h2> 3. 프로젝트 세부내용 </h2></div>
+<div align="center"><h2 id="3-프로젝트-세부내용"> 3. 프로젝트 세부내용 </h2></div>
 
 <h3>📂 프로젝트 구조 📂</h3>
 
@@ -225,4 +225,4 @@ npm run preview
 
 <br/>
 
-<div align="center"><h2> 4. Reference </h2></div>
+<div align="center"><h2 id="4-Reference"> 4. Reference </h2></div>
