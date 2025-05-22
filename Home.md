@@ -63,10 +63,11 @@ Swiper, TailwindCss, OpenRouter AI
 
 | 팀장(PM) | 팀원 | 팀원 | 팀원(PL) |
 |-------|-------|-------|-------|
-| <img src="https://github.com/user-attachments/assets/f040c1ff-c9ee-42a0-a26a-4fc0ffb33a68" alt="설명" width="200" height="200"/> | <img src="https://github.com/user-attachments/assets/2e847766-62ea-41bd-8e77-b3d9063e2354" alt="설명" width="200" height="200"/> | <img src="https://github.com/user-attachments/assets/76387a40-7039-41cc-b666-cb9af2fb67f3" alt="설명" width="200" height="200"/> | <img src="https://github.com/user-attachments/assets/f040c1ff-c9ee-42a0-a26a-4fc0ffb33a68" alt="설명" width="200" height="200"/> |
+| <img src="https://github.com/user-attachments/assets/c913a593-33b2-4635-9eb2-524cd5df86a6" alt="설명" width="200" height="200"/> | <img src="https://github.com/user-attachments/assets/2e847766-62ea-41bd-8e77-b3d9063e2354" alt="설명" width="200" height="200"/> | <img src="https://github.com/user-attachments/assets/76387a40-7039-41cc-b666-cb9af2fb67f3" alt="설명" width="200" height="200"/> | <img src="https://github.com/user-attachments/assets/faa55a68-1bb1-49d9-9430-a11f6cc417c3" alt="설명" width="200" height="200"/> |
 | <div align="center">김경민</div> | <div align="center">김연호</div> | <div align="center">김현지</div> | <div align="center">이선진</div> |
 | <div align="center">ENTP</div> | <div align="center">ENFP</div> | <div align="center">ENTJ</div> | <div align="center">INFJ</div> |
 | <div align="center">[github](https://github.com/JJUKKULI)</div> | <div align="center">[github](https://github.com/KYDDD)</div> | <div align="center">[github](https://github.com/hyunji1117)</div> | <div align="center">[github](https://github.com/SJ-1011)</div> |
+
 
 
 
