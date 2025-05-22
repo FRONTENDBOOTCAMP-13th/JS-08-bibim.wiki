@@ -292,6 +292,9 @@ Nous Research DeepHermes-3: 빠르고 답을 잘 출력하지만, 가끔 다른 
 **게임 모음 화면(Game main page)**
 
 ![게임 모음 화면](https://github.com/user-attachments/assets/3c383658-ce4c-46c0-9e0e-e25daeb3344f)
+
+<br/>
+
 ![카테고리 게임 화면](https://github.com/user-attachments/assets/f2005ee7-1d3b-4192-8f27-1a24336cd44a)
 
 
