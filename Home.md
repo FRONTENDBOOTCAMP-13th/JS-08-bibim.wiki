@@ -225,4 +225,18 @@ npm run preview
 
 <br/>
 
+<h3>🦜 프로젝트 미리보기 🦜</h3>
+
+**첫 화면(Landing page)**
+
+첫 화면 이미지
+
+**메인 화면(Main page)**
+
+메인 화면 이미지
+
+그 외에 기능들 설명...
+
+
+
 <div align="center"><h2 id="4-Reference"> 4. Reference </h2></div>
