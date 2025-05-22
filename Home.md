@@ -274,6 +274,12 @@ npm run preview
 * 퀴즈 문제 생성에 사용된 기사 외에 나머지 6개 기사를 추천 리스트로 표시
 * 제목, 설명, 날짜를 출력하며 클릭 시 원문 링크로 이동  
 
+<video width="640" height="360" controls>
+  <source src="path/to/video.mp4" type="video/mp4" />
+  브라우저가 video 태그를 지원하지 않습니다.
+</video>
+
+
 **게임 모음 화면(Game main page)**
 
 ![게임 모음 화면](https://github.com/user-attachments/assets/3c383658-ce4c-46c0-9e0e-e25daeb3344f)
