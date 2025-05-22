@@ -267,9 +267,19 @@ npm run preview
 ![퀴즈 화면 이미지](https://github.com/user-attachments/assets/2ed1afc9-4fd5-4b43-8b05-bc56e23a7106)
 
 **퀴즈 문제 생성 및 정답 처리**
-* OpenRouter(DeepSeek Chat)를 통해 뉴스 기반 퀴즈 3문제 생성  
+* OpenRouter(OpenGV Lab의 InternVL3-14B모델, Nous Research의 DeepHermes-3모델)를 통해 뉴스 기반 퀴즈 3문제 생성  
 * 각 선택지 클릭 시 정오 판별 및 정답이면 +50P 적립 (중복 정답 방지)  
 * 재도전 버튼 클릭 시 문제 리셋
+
+<details>
+<summary> 성능 이슈 </summary>
+Deepseek: 원하는 출력이 나오기까지 시간이 평균 20초가량 소모 / JSON 형식의 답을 제대로 출력하지 못함 <br/>
+Microsoft phi-4: 제대로된 값을 출력하지 못함<br/>
+OpenGV Lab InternVL3-14B: 가장 빠르고 정확한 답을 출력하나, 사용량이 많아 요청이 어려울 수 있음<br/>
+Nous Research DeepHermes-3: 빠르고 답을 잘 출력하지만, 가끔 다른 언어들로 출력을 함
+</details>
+
+
 
 **맞춤 뉴스 기사 출력**
 * 퀴즈 문제 생성에 사용된 기사 외에 나머지 6개 기사를 추천 리스트로 표시
