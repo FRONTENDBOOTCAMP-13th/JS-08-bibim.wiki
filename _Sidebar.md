@@ -1,1 +1,0 @@
-![[image](https://github.com/user-attachments/assets/16db373f-82d7-437b-a082-560c6004f183)](https://paljobibim.netlify.app/)
