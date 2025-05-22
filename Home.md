@@ -229,7 +229,9 @@ npm run preview
 
 **첫 화면(Landing page)**
 
+
 첫 화면 이미지
+
 
 **메인 화면(Main page)**
 
