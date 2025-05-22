@@ -148,7 +148,7 @@ Wagle
 |   |   |   `-- YTN_2014_logo.svg
 |   |   |-- toggle-menu.html
 |   |   `-- webp
-|   |   `-- 503error.webp
+|   |       `-- 503error.webp
 |   |-- storage.ts
 |   |-- style.css
 |   |-- styles
