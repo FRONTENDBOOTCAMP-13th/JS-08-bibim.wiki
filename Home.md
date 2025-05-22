@@ -69,7 +69,7 @@ Swiper, TailwindCss, OpenRouter AI
 | <div align="center">[github](https://github.com/JJUKKULI)</div> | <div align="center">[github](https://github.com/KYDDD)</div> | <div align="center">[github](https://github.com/hyunji1117)</div> | <div align="center">[github](https://github.com/SJ-1011)</div> |
 
 
-
+<br/>
 
 
 ## 3. 프로젝트 세부내용
@@ -146,3 +146,6 @@ Wagle
 `-- vite.config.js
 
 ```
+
+
+<br/>
