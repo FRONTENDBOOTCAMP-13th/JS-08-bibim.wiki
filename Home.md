@@ -17,7 +17,7 @@
 
 ## 1. 프로젝트 개요
 
-<div align="center">### ✨ 프로젝트 이름
+<div align="center"><h3> ✨ 프로젝트 이름 </h3>
 
 Wagle: 뉴스가 모이는 곳
 
