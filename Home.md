@@ -230,12 +230,13 @@ npm run preview
 **첫 화면(Landing page)**
 
 
-첫 화면 이미지
+![첫 화면 이미지](https://github.com/user-attachments/assets/be62b606-d2c1-4c75-b478-d1fa2654237d)
+
 
 
 **메인 화면(Main page)**
 
-메인 화면 이미지
+![메인 화면 이미지](https://github.com/user-attachments/assets/2487edd4-fa3b-4371-97a5-3803587e3bde)
 
 그 외에 기능들 설명...
 
