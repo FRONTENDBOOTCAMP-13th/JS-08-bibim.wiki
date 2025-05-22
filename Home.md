@@ -278,8 +278,11 @@ npm run preview
 # **게임 모음 화면(Game main page)**
 
 ![게임 모음 화면](https://github.com/user-attachments/assets/3c383658-ce4c-46c0-9e0e-e25daeb3344f)
-
-## ??
+![image](https://github.com/user-attachments/assets/e646d6f3-095f-4a7f-b620-7cf10d1dcf5b)
+## 뉴스 카테고리 추천해주는 게임
+* 다음 버튼을 눌러가면서 클릭한 답변을 배열에 저장
+* 이전 버튼을 누르면 이전에 눌렀던 부분이 저장된 상태로 이전페이지로 돌아갈수 있음
+* 배열에 차곡차곡 담아서 비밀의 로직을 거쳐서 테스트 결과로 보여줌
 
 
 
