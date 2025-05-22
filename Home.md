@@ -17,7 +17,6 @@
 
 ## 1. 프로젝트 개요
 
-<div align="center">
 <h3> ✨ 프로젝트 이름 ✨ </h3>
 
 Wagle: 뉴스가 모이는 곳
@@ -49,12 +48,10 @@ Wagle: 뉴스가 모이는 곳
 Swiper, TailwindCss, OpenRouter AI
 
 
-</div>
 <br/>
 
 ## 2. 팀 소개
 
-<div align="center">
 
 <h3>팀 이름</h3>
 
@@ -73,7 +70,6 @@ Swiper, TailwindCss, OpenRouter AI
 
 
 
-</div>
 
 ## 3. 프로젝트 세부내용
 
