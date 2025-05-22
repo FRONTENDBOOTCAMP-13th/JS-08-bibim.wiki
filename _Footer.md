@@ -8,6 +8,6 @@
   <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" height="28"/>
 </a>
 
-<a href="https://paljobibim.netlify.app" target="_blank">
-  <img src="https://private-user-images.githubusercontent.com/109647265/446434719-4f58096c-df96-4a75-9bbb-5f51fff60400.png?raw=true" width="40" height="40" alt="GitHub or Notion Icon" />
+<a href="https://yourdomain.com/mypage" target="_blank">
+  <img src="https://img.shields.io/badge/MYPAGE-007BFF?style=for-the-badge&logoColor=white" alt="MYPAGE" />
 </a>
