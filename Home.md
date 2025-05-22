@@ -27,7 +27,7 @@
 
 <br/>
 
-<div align="center"><h2> 1. 프로젝트 개요 </h2></div>
+<div align="center"><h2 id="1-프로젝트-개요"> 1. 프로젝트 개요 </h2></div>
 
 <h3> ✨ 프로젝트 이름 ✨ </h3>
 
