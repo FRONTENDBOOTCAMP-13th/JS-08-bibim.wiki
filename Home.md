@@ -77,7 +77,7 @@ Swiper, TailwindCss, OpenRouter AI
 <h3>📂프로젝트 구조📂</h3>
 
 ```
-.
+Wagle
 |-- README.md
 |-- eslint.config.js
 |-- index.html
