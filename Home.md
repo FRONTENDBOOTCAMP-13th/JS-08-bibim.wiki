@@ -268,3 +268,5 @@ npm run preview
   - [https://claude.ai/](https://claude.ai/)
 - OpenRouter AI
   - [OpenRouter AI](https://openrouter.ai/)
+- Magic Patterns
+  - [Magic Patterns](https://www.magicpatterns.com/)
