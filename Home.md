@@ -69,7 +69,7 @@ Swiper, TailwindCss, OpenRouter AI
 | 사진 | 사진 | 사진 | ![SnowDuck](https://github.com/user-attachments/assets/f040c1ff-c9ee-42a0-a26a-4fc0ffb33a68) |
 | 김경민 | 김연호 | 김현지 | 이선진 |
 | ENTP | ENFP | ENTJ | INFJ |
-| [깃허브 링크](https://github.com/JJUKKULI) | [깃허브 링크](https://github.com/KYDDD) | [깃허브 링크](https://github.com/hyunji1117) | [github](https://github.com/SJ-1011) |
+| [github](https://github.com/JJUKKULI) | [github](https://github.com/KYDDD) | [github](https://github.com/hyunji1117) | [github](https://github.com/SJ-1011) |
 
 
 </div>
