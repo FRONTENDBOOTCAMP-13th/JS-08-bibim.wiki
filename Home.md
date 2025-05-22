@@ -55,7 +55,7 @@ Wagle: 뉴스가 모이는 곳
 
 <h3> 📖 사용한 라이브러리 및 외부 서비스 📖 </h3>
 
-Swiper, TailwindCSS, OpenRouter AI
+`Swiper`, `TailwindCSS`, `OpenRouter AI`
 
 <details>
 <summary>OpenRouter AI</summary>
@@ -78,6 +78,8 @@ OpenRouter는 다양한 AI 모델을 하나의 통합 API를 통해 제공하는
 
 팔조 비빔면
 
+
+
 <br/>
 
 <h3>🌳팀원 소개🌳</h3>
@@ -96,6 +98,9 @@ OpenRouter는 다양한 AI 모델을 하나의 통합 API를 통해 제공하는
 <div align="center"><h2> 3. 프로젝트 세부내용 </h2></div>
 
 <h3>📂프로젝트 구조📂</h3>
+
+<details>
+<summary>프로젝트 구조 보기</summary>
 
 ```
 Wagle
@@ -167,6 +172,10 @@ Wagle
 `-- vite.config.js
 
 ```
+
+
+</details>
+
 
 
 <br/>
