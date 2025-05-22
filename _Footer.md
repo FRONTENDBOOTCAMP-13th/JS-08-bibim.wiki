@@ -8,6 +8,6 @@
   <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" height="28"/>
 </a>
 
-<a href="https://yourdomain.com/mypage" target="_blank">
-  <img src="https://img.shields.io/badge/MYPAGE-007BFF?style=for-the-badge&logoColor=white" alt="MYPAGE" />
+<a href="https://paljobibim.netlify.app" target="_blank">
+  <img src="https://img.shields.io/badge/Wagle-e0f0fe?style=for-the-badge&logoColor=white" alt="WAGLE" />
 </a>
