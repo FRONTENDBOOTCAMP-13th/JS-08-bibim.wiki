@@ -66,8 +66,9 @@ Swiper, TailwindCss, OpenRouter AI
 
 | 팀장(PM) | 팀원 | 팀원 | 팀원(PL) |
 |-------|-------|-------|-------|
-| 사진 | 사진 | 사진 | 사진 |
+| 사진 | 사진 | 사진 | ![SnowDuck](https://github.com/user-attachments/assets/f040c1ff-c9ee-42a0-a26a-4fc0ffb33a68) |
 | 김경민 | 김연호 | 김현지 | 이선진 |
+
 
 
 </div>
