@@ -29,6 +29,10 @@
 
 <div align="center"><h2 id="1-프로젝트-개요"> 1. 프로젝트 개요 </h2></div>
 
+![Wagle logo](https://github.com/user-attachments/assets/4f58096c-df96-4a75-9bbb-5f51fff60400)
+
+
+
 <h3> ✨ 프로젝트 이름 ✨ </h3>
 
 Wagle: 뉴스가 모이는 곳
