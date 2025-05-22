@@ -273,10 +273,12 @@ npm run preview
 
 <details>
 <summary> 성능 이슈 </summary>
-Deepseek: 원하는 출력이 나오기까지 시간이 평균 20초가량 소모 / JSON 형식의 답을 제대로 출력하지 못함 <br/>
-Microsoft phi-4: 제대로된 값을 출력하지 못함<br/>
-OpenGV Lab InternVL3-14B: 가장 빠르고 정확한 답을 출력하나, 사용량이 많아 요청이 어려울 수 있음<br/>
-Nous Research DeepHermes-3: 빠르고 답을 잘 출력하지만, 가끔 다른 언어들로 출력을 함
+<ul>
+<li>Deepseek: 원하는 출력이 나오기까지 시간이 평균 20초가량 소모 / JSON 형식의 답을 제대로 출력하지 못함 </li>
+<li>Microsoft phi-4: 제대로된 값을 출력하지 못함</li>
+<li>OpenGV Lab InternVL3-14B: 가장 빠르고 정확한 답을 출력하나, 사용량이 많아 요청이 어려울 수 있음</li>
+<li>Nous Research DeepHermes-3: 빠르고 답을 잘 출력하지만, 가끔 다른 언어들로 출력을 함</li>
+</ul>
 </details>
 
 
