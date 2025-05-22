@@ -74,7 +74,7 @@ OpenRouter는 다양한 AI 모델을 하나의 통합 API를 통해 제공하는
 <div align="center"><h2> 2. 팀 소개 </h2></div>
 
 
-<h3>🍜팀 이름🍜</h3>
+<h3>🍜 팀 이름 🍜</h3>
 
 팔조 비빔면
 
@@ -82,7 +82,7 @@ OpenRouter는 다양한 AI 모델을 하나의 통합 API를 통해 제공하는
 
 <br/>
 
-<h3>🌳팀원 소개🌳</h3>
+<h3>🌳 팀원 소개 🌳</h3>
 
 | 팀장(PM) | 팀원 | 팀원 | 팀원(PL) |
 |-------|-------|-------|-------|
@@ -97,7 +97,7 @@ OpenRouter는 다양한 AI 모델을 하나의 통합 API를 통해 제공하는
 
 <div align="center"><h2> 3. 프로젝트 세부내용 </h2></div>
 
-<h3>📂프로젝트 구조📂</h3>
+<h3>📂 프로젝트 구조 📂</h3>
 
 <details>
 <summary>프로젝트 구조 보기</summary>
@@ -179,3 +179,44 @@ Wagle
 
 
 <br/>
+
+<h3>💡 프로젝트 실행 방법 💡</h3>
+
+<details>
+<summary>CLI</summary>
+
+Wagle을 로컬에서 이용하시려면, 아래의 CLI 명령을 따라주세요.
+
+```bash
+git clone https://github.com/FRONTENDBOOTCAMP-13th/JS-08-bibim
+```
+
+git으로 clone을 합니다.
+
+```bash
+npm i
+```
+
+필요한 패키지를 설치합니다.
+
+```bash
+npm run dev
+```
+
+개발 모드로 실행합니다.
+<br/>
+빌드 모드로 실행하기 위해서는 아래의 명령어를 입력하세요.
+
+```bash
+npm run build
+npm run preview
+```
+
+</details>
+
+<details>
+<summary>주소로 프로젝트 들어가기</summary>
+
+<a href="https://paljobibim.netlify.app/">https://paljobibim.netlify.app/</a>
+
+</details>
