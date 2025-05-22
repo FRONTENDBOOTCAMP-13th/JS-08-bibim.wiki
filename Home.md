@@ -235,22 +235,44 @@ npm run preview
 
 <h3>🦜 프로젝트 미리보기 🦜</h3>
 
-**첫 화면(Landing page)**
+-
 
-
+# **첫 화면(Landing page)**
 ![첫 화면 이미지](https://github.com/user-attachments/assets/be62b606-d2c1-4c75-b478-d1fa2654237d)
 
+## 출석 체크 렌더링 및 연속 출석 계산
+* generateCalendar()로 1일 시작 요일, 말일 계산 후 빈칸 포함한 배열 구성
+* 출석 기록(localStorage.pointLog)에 따라 달력 셀 색상 지정
+* 최근 날짜 기준으로 연속 출석 횟수 계산
 
+## 포인트 렌더링 및 트로피 출력
+* localStorage에서 포인트 불러와 표시
+* 누적 포인트에 따라 동적으로 트로피 SVG 삽입 (bronze, silver, gold)
 
-**메인 화면(Main page)**
+-
+
+# **메인 화면(Main page)**
 
 ![메인 화면 이미지](https://github.com/user-attachments/assets/2487edd4-fa3b-4371-97a5-3803587e3bde)
 
+## 즐겨찾기 기사 및 열람 기록 출력
+* 즐겨찾기 또는 열람한 기사들을 각각 localStorage에서 불러와 DOM에 삽입
+* 삭제 버튼 클릭 시 해당 기사 localStorage에서 제거 및 DOM에서 삭제 처리
 
-**퀴즈 화면(Quiz page)**
+- 
+
+# **퀴즈 화면(Quiz page)**
 
 ![퀴즈 화면 이미지](https://github.com/user-attachments/assets/2ed1afc9-4fd5-4b43-8b05-bc56e23a7106)
 
+## 퀴즈 문제 생성 및 정답 처리
+* OpenRouter(DeepSeek Chat)를 통해 뉴스 기반 퀴즈 3문제 생성  
+* 각 선택지 클릭 시 정오 판별 및 정답이면 +50P 적립 (중복 정답 방지)  
+* 재도전 버튼 클릭 시 문제 리셋
+
+## 맞춤 뉴스 기사 출력
+* 퀴즈 문제 생성에 사용된 기사 외에 나머지 6개 기사를 추천 리스트로 표시
+* 제목, 설명, 날짜를 출력하며 클릭 시 원문 링크로 이동  
 
 **게임 모음 화면(Game main page)**
 
