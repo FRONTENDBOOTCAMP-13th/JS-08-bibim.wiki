@@ -235,7 +235,7 @@ npm run preview
 
 <h3>🦜 프로젝트 미리보기 🦜</h3>
 
--
+---
 
 # **첫 화면(Landing page)**
 ![첫 화면 이미지](https://github.com/user-attachments/assets/be62b606-d2c1-4c75-b478-d1fa2654237d)
@@ -249,7 +249,7 @@ npm run preview
 * localStorage에서 포인트 불러와 표시
 * 누적 포인트에 따라 동적으로 트로피 SVG 삽입 (bronze, silver, gold)
 
--
+---
 
 # **메인 화면(Main page)**
 
@@ -259,7 +259,7 @@ npm run preview
 * 즐겨찾기 또는 열람한 기사들을 각각 localStorage에서 불러와 DOM에 삽입
 * 삭제 버튼 클릭 시 해당 기사 localStorage에서 제거 및 DOM에서 삭제 처리
 
-- 
+---
 
 # **퀴즈 화면(Quiz page)**
 
