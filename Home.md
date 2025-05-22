@@ -282,7 +282,8 @@ npm run preview
 **게임 모음 화면(Game main page)**
 
 ![게임 모음 화면](https://github.com/user-attachments/assets/3c383658-ce4c-46c0-9e0e-e25daeb3344f)
-![카테고리 게임 화면](https://github.com/user-attachments/assets/a9b85211-8ae6-4bb7-9b10-b789d883cd53)
+![카테고리 게임 화면](https://github.com/user-attachments/assets/f2005ee7-1d3b-4192-8f27-1a24336cd44a)
+
 
 **뉴스 카테고리 추천해주는 게임**
 * 다음 버튼을 눌러가면서 클릭한 답변을 배열에 저장
