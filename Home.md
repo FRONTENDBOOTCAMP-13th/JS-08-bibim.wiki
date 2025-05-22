@@ -74,4 +74,75 @@ Swiper, TailwindCss, OpenRouter AI
 
 ## 3. 프로젝트 세부내용
 
-내용...
+<h3>📂프로젝트 구조📂</h3>
+
+```
+.
+|-- README.md
+|-- eslint.config.js
+|-- index.html
+|-- package-lock.json
+|-- package.json
+|-- prettier.config.js
+|-- project-structure.txt
+|-- public
+|   |-- font
+|   |   |-- pretendardvariable.css
+|   |   `-- woff2
+|   |   `-- PretendardVariable.woff2
+|   |-- iconLogo.svg
+|   |-- logo.svg
+|   |-- vite.svg
+|   `-- wagle.svg
+|-- src
+|   |-- components
+|   |   |-- category.html
+|   |   |-- footer.html
+|   |   |-- header.html
+|   |   `-- quiz.html
+|   |-- counter.ts
+|   |-- main.ts
+|   |-- pages
+|   |   |-- game
+|   |   |   |-- baseball-game.html
+|   |   |   |-- game-page.html
+|   |   |   |-- question-game.html
+|   |   |   `-- soccer-game.html
+|   |   |-- main-page.html
+|   |   |-- naverapi.html
+|   |   |-- quiz.html
+|   |   |-- svg
+|   |   |   |-- Asiae_CI_Light.svg
+|   |   |   |-- Dong-a_Ilbo_logo.svg
+|   |   |   |-- Hankyorehe.svg
+|   |   |   |-- Hankyung_logo.svg
+|   |   |   |-- Seoul_Shinmun_logo.svg
+|   |   |   |-- The_JoongAng_logo.svg
+|   |   |   |-- The_kyunghyang_shinmun_logo.svg
+|   |   |   `-- YTN_2014_logo.svg
+|   |   |-- toggle-menu.html
+|   |   `-- webp
+|   |   `-- 503error.webp
+|   |-- storage.ts
+|   |-- style.css
+|   |-- styles
+|   |-- types
+|   |   `-- swiper-css.d.ts
+|   |-- typescript
+|   |   |-- baseball-game.ts
+|   |   |-- category.ts
+|   |   |-- landingPage.ts
+|   |   |-- main-page.ts
+|   |   |-- naverapi.ts
+|   |   |-- question-game.ts
+|   |   |-- quiz.ts
+|   |   |-- search-page.ts
+|   |   |-- soccer-game.ts
+|   |   |-- toggle-menu.ts
+|   |   `-- updatePoint.ts
+|   |-- typescript.svg
+|   `-- vite-env.d.ts
+|-- tsconfig.json
+`-- vite.config.js
+
+```
