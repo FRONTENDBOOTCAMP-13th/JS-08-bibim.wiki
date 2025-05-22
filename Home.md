@@ -41,22 +41,33 @@ Wagle: 뉴스가 모이는 곳
 
 <h3> 🛠️ 개발 환경 🛠️ </h3>
 
-| 분류 | 개발 환경 |
-|-------|-------|
-| 언어 | HTML, CSS, TailwindCSS, Javascript, Typescript |
-| OS | Window, MacOS |
-| 배포 | Netlify |
-| 빌드 | Vite |
-| IDE / Editor | VScode |
-| 협업 | Discord, Notion |
-| 디자인 | Figma |
+| 분류 | 개발 환경 | 링크 |
+|-------|-------|-------|
+| 언어 | HTML, CSS, TailwindCSS, Javascript, Typescript | |
+| OS | Window, MacOS | |
+| 배포 | Netlify | [Wagle](https://paljobibim.netlify.app/) |
+| 빌드 | Vite | |
+| IDE / Editor | VScode | |
+| 협업 | Discord, Notion | [notion](https://www.notion.so/1ed73873401a80fdb202cb6ebf756014?pvs=4) |
+| 디자인 | Figma | [figma](https://www.figma.com/design/OeyGQ0o6MVOlnv1AbRkBbj/%ED%8C%94%EC%A1%B0%EB%B9%84%EB%B9%94%EB%A9%B4-%ED%94%BC%EA%B7%B8%EB%A7%88?node-id=0-1&p=f&t=C0a9J4Fmhn7QehoW-0) |
 
 <br/>
 
 <h3> 📖 사용한 라이브러리 및 외부 서비스 📖 </h3>
 
-Swiper, TailwindCss, OpenRouter AI
+Swiper, TailwindCSS, OpenRouter AI
 
+<details>
+<summary>OpenRouter AI</summary>
+
+https://openrouter.ai/
+
+<br/>
+
+OpenRouter는 다양한 AI 모델을 하나의 통합 API를 통해 제공하는 플랫폼으로, OpenAI, Anthropic, Google, Meta 등 주요 LLM 제공자의 모델을 단일 인터페이스에서 사용할 수 있게 해줍니다.<br/>
+이 플랫폼은 자동 라우팅, 장애 허용, 비용 최적화 기능을 통해 개발자가 손쉽게 여러 AI 모델을 통합하고 활용할 수 있도록 지원합니다.<br/>
+우리 팀은 이 플랫폼의 `opengvlab/internvl3-14b:free`와 `nousresearch/deephermes-3-mistral-24b-preview:free`를 이용합니다.
+</details>
 
 <br/>
 
