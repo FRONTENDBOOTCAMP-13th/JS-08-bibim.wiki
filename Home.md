@@ -31,6 +31,47 @@
 
 ![Wagle logo](https://github.com/user-attachments/assets/4f58096c-df96-4a75-9bbb-5f51fff60400)
 
+<br/>
+
+뉴스 API를 이용한 뉴스레터 사이트="center"><h1> Wagle: 뉴스가 모이는 곳 </h1></div>
+<div align="center">
+<img src="https://github.com/user-attachments/assets/72caa4e9-cb93-4767-8fe3-92849aa32331" alt="커비" width="150"/>
+<img src="https://github.com/user-attachments/assets/b998df05-7b6b-456f-a9b0-397fb7e48c00" alt="망곰" width="150"/>
+<img src="https://github.com/user-attachments/assets/0285f477-2563-40d0-8ed8-0a3a8c09cdd9" alt="춘식" width="150"/>
+<img src="https://github.com/user-attachments/assets/af006025-7e93-4e5a-a456-ba8202fb9fe4" alt="하츄핑" width="150"/>
+</div>
+
+
+<div align="center">멋쟁이 사자처럼 프론트엔드 부트캠프 13기 JS 프로젝트 8조 팔조비빔면</div>
+
+<br/>
+
+<div align="center"><h2> 목차 </h2></div>
+
+[1. 프로젝트 개요](#1-프로젝트-개요)
+<br/>
+[2. 팀 소개](#2-팀-소개)
+<br/>
+[3. 프로젝트 세부내용](#3-프로젝트-세부내용)
+<br/>
+[4. Reference](#4-Reference)
+<br/>
+<br/>
+
+---
+
+<br/>
+
+<div align="center"><h2 id="1-프로젝트-개요"> 1. 프로젝트 개요 </h2></div>
+
+![Wagle logo](https://github.com/user-attachments/assets/4f58096c-df96-4a75-9bbb-5f51fff60400)
+
+<br/>
+
+뉴스 API를 이용한 뉴스레터 사이트
+
+<br/>
+
 
 
 <h3> ✨ 프로젝트 이름 ✨ </h3>
