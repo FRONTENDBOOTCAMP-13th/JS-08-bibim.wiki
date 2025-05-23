@@ -131,8 +131,7 @@ OpenRouter는 다양한 AI 모델을 하나의 통합 API를 통해 제공하는
 
 ※ 모든 페이지는 [토글창] 열 수 있음!
 ```
-![image](https://github.com/user-attachments/assets/f195817f-e818-4e71-b436-e7335dc55902)
-
+![image](https://github.com/user-attachments/assets/d94d99a0-0642-4c77-b573-00450d82fc64)
 <h3>📂 프로젝트 구조 📂</h3>
 
 <details>
