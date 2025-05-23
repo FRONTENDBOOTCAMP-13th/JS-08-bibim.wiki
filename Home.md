@@ -29,7 +29,8 @@
 
 <div align="center"><h2 id="1-프로젝트-개요"> 1. 프로젝트 개요 </h2></div>
 
-![Wagle logo](https://github.com/user-attachments/assets/4f58096c-df96-4a75-9bbb-5f51fff60400)
+![Wagle logo](https://github.com/user-attachments/assets/695ae6dc-9921-4cf9-ae4e-e99ad856690c)
+
 
 <br/>
 
