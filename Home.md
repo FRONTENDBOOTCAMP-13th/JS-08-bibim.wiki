@@ -33,7 +33,9 @@
 
 <br/>
 
-뉴스 API를 이용한 뉴스레터 사이트="center"><h1> Wagle: 뉴스가 모이는 곳 </h1></div>
+뉴스 API를 이용한 뉴스레터 사이트
+
+<div align="center"><h1> Wagle: 뉴스가 모이는 곳 </h1></div>
 <div align="center">
 <img src="https://github.com/user-attachments/assets/72caa4e9-cb93-4767-8fe3-92849aa32331" alt="커비" width="150"/>
 <img src="https://github.com/user-attachments/assets/b998df05-7b6b-456f-a9b0-397fb7e48c00" alt="망곰" width="150"/>
