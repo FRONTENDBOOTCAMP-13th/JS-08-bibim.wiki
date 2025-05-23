@@ -118,6 +118,8 @@ OpenRouter는 다양한 AI 모델을 하나의 통합 API를 통해 제공하는
 
 <h3>🚶🏻 유저 플로우 🚶🏻<h3>
 
+
+
 ```
 [랜딩페이지]
   └─> [메인페이지]
@@ -129,6 +131,7 @@ OpenRouter는 다양한 AI 모델을 하나의 통합 API를 통해 제공하는
 
 ※ 모든 페이지는 [토글창] 열 수 있음!
 ```
+![image](https://github.com/user-attachments/assets/b939fb08-fba9-4fd0-9451-048d7248f7d1)
 
 
 <h3>📂 프로젝트 구조 📂</h3>
