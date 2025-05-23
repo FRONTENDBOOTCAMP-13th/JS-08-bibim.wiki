@@ -29,7 +29,8 @@
 
 <div align="center"><h2 id="1-프로젝트-개요"> 1. 프로젝트 개요 </h2></div>
 
-![Wagle logo](https://github.com/user-attachments/assets/695ae6dc-9921-4cf9-ae4e-e99ad856690c)
+
+![ChatGPT Image 2025년 5월 23일 오전 11_42_54](https://github.com/user-attachments/assets/b383bf42-29d9-48ac-a24a-14e5c5a5711f)
 
 
 <br/>
